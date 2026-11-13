@@ -1,6 +1,20 @@
-﻿namespace ThreadDemo.Domain;
+namespace ThreadDemo.Domain;
 
-public class Class1
+public sealed class ThreadExperiments
 {
+    public void RunSequential()
+    {
+        Work("A");
+        Work("B");
+    }
 
+    private static void Work(string name)
+    {
+        for (int i = 0; i < 5; i++) {
+
+            // La classe Thread è builtin in C# e permette di gestire i threads
+            Console.WriteLine($"Name: {name} - Thread: {Thread.CurrentThread.ManagedThreadId}");
+            Thread.Sleep(500);
+        }
+    }
 }
