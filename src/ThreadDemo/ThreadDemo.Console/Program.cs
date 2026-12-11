@@ -1,4 +1,4 @@
-﻿using ThreadDemo.Domain;
+using ThreadDemo.Domain;
 
 var experiments = new ThreadExperiments();
 
