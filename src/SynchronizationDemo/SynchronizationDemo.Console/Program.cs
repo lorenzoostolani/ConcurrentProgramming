@@ -2,6 +2,7 @@
 
 // new expt
 var semaphore = new SemaphoreExperiment();
+var producerConsumer = new ProducerConsumer();
 
 while (true)
 {
@@ -20,6 +21,7 @@ while (true)
             break;
 
         case "2":
+            producerConsumer.Run();
             break;
 
         case "0":
